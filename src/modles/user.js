@@ -67,7 +67,7 @@ const userSchema = new mongoose.Schema({
   },
 
   resetPasswordExpires:{
-    type:Date
+    type:Date 
   },
 
   skills: {

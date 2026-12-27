@@ -5,7 +5,7 @@ const userAuth=async(req,res,next)=>{
    try{
     const{token}=req.cookies;
     if(!token){
-        throw new Error("token is next valid!!");
+        return res.status(401).send("please login")
     }
     const decodedobj=await jwt.verify(token,"dev@tinder$790");
     const{_id}=decodedobj;
